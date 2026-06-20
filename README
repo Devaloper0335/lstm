@@ -1,0 +1,46 @@
+# LSTM Sentiment Analysis Web App
+
+This project is a complete AI web app using:
+- LSTM (Deep Learning)
+- FastAPI (Backend)
+- HTML + JS (Frontend)
+
+## 🚀 Setup
+
+### 1. Install dependencies
+pip install -r requirements.txt
+
+### 2. Train model
+cd backend
+python model.py
+
+### 3. Run API
+uvicorn main:app --reload
+
+### 4. Open frontend
+Open frontend/index.html in browser
+
+## 📡 API Endpoints
+
+POST /predict
+
+Request:
+{
+  "text": "I love this movie"
+}
+
+Response:
+{
+  "sentiment": "Positive",
+  "confidence": 0.95
+}
+
+## 💡 Features
+- LSTM-based sentiment analysis
+- FastAPI backend
+- Simple frontend UI
+
+## 🔥 Future Improvements
+- Add Bi-LSTM
+- Add attention mechanism
+- Deploy on cloud
